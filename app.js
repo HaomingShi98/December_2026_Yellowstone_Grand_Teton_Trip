@@ -50,7 +50,8 @@ function renderDays(){
   const toggle=el('span','toggle','+');
   toggle.setAttribute('aria-hidden','true');
   summary.append(date,heading,toggle);
-  const body=el('div','day-body'+(d.photo?' has-photo':''));
+  const body=el('div','day-body');
+  body.append(renderDayPhotos(d.num));
   const notes=el('div','day-notes');
   for(const n of d.notes){
    const item=el('div','note');
@@ -71,16 +72,72 @@ function renderDays(){
    notes.append(links);
   }
   body.append(notes);
-  if(d.photo){
-   const caption=t(gallery.find(([id])=>id===d.photo)[1]);
-   const figure=el('figure','day-photo');
-   figure.append(makeImage(d.photo,caption),el('figcaption',null,caption));
-   body.append(figure);
-  }
   disclosure.append(summary,body);
   card.append(disclosure);
   container.append(card);
  }
+}
+function renderDayPhotos(dayNumber){
+ const photos=dayPhotos[dayNumber-1];
+ const section=el('section','day-photos');
+ const header=el('div','day-photos-header');
+ header.append(el('h4',null,phrase('Day '+dayNumber+' in pictures','第 '+dayNumber+' 天 · 照片')));
+ const grid=el('div','day-photos-grid');
+ for(const [index,photo] of photos.entries()){
+  const title=t(photo.title);
+  const card=el('figure','day-photo-card');
+  card.hidden=index>=4;
+  const source=photo.source||(photo.asset&&assetUrl(photo.asset));
+  const button=el('button','day-photo-trigger');
+  button.type='button';
+  button.setAttribute('aria-label',phrase('View photo: ','查看照片：')+title);
+  const img=photo.asset?makeImage(photo.asset,title):el('img');
+  if(!photo.asset){
+   img.alt=title;
+   img.loading='lazy';
+   img.decoding='async';
+   img.referrerPolicy='no-referrer';
+   let retried=false;
+   img.addEventListener('error',()=>{
+    if(!retried&&photo.backup){retried=true;img.src=photo.backup;return;}
+    const fallback=external(phrase('Open photo at source ↗','打开来源照片 ↗'),source);
+    fallback.className='photo-fallback';
+    button.replaceWith(fallback);
+   });
+   img.src=photo.local||photo.url;
+  }
+  button.append(img);
+  button.addEventListener('click',()=>{
+   const large=$('#large-photo');
+   large.referrerPolicy='no-referrer';
+   large.src=img.currentSrc||img.src;
+   large.alt=title;
+   $('#photo-caption').textContent=title;
+   $('#photo-viewer').showModal();
+  });
+  const caption=el('figcaption','day-photo-caption');
+  caption.append(el('span',null,title));
+  if(photo.source)caption.append(external(phrase('Source ↗','来源 ↗'),photo.source));
+  card.append(button,caption);
+  grid.append(card);
+ }
+ if(photos.length>4){
+  const more=el('button','show-day-photos');
+  more.type='button';
+  more.setAttribute('aria-expanded','false');
+  grid.id='day-photos-'+dayNumber;
+  more.setAttribute('aria-controls',grid.id);
+  function togglePhotos(expanded){
+   Array.from(grid.children).forEach((card,i)=>{card.hidden=i>=4&&!expanded;});
+   more.setAttribute('aria-expanded',String(expanded));
+   more.textContent=expanded?phrase('Show fewer','收起照片'):phrase('See all '+photos.length+' photos','查看全部 '+photos.length+' 张照片');
+  }
+  togglePhotos(false);
+  more.addEventListener('click',()=>togglePhotos(more.getAttribute('aria-expanded')!=='true'));
+  header.append(more);
+ }
+ section.append(header,grid);
+ return section;
 }
 function renderFilters(focus=false){
  const list=$('#day-filters');

@@ -16,3 +16,20 @@
 @media print{.mast,.hero-actions,.filters,.toggle,.pin-panel select,.copy-status,.footer{display:none}.hero{min-height:0;color:#111;background:none;display:block}.hero-copy{display:block;padding:12px}.hero h1{font-size:3rem}.hero-sub,.hero .eyebrow{color:#111}.hero-art{display:none}.section{padding:24px 0}.map-section{background:#fff;color:#111}.map-grid{display:block}.schematic{display:none}.pin-list{max-height:none}.gallery{grid-template-columns:repeat(3,1fr)}.day{break-inside:avoid}}
 .photo-button{display:block;width:100%;border:0;padding:0;background:none;color:inherit}.photo-button:hover img{filter:brightness(.91)}.photo-button:focus-visible{outline-offset:-4px}
 #photo-viewer{max-width:min(780px,94vw);border:1px solid #78927f;padding:12px;border-radius:14px;background:#11291d;color:#f9f5e8}#photo-viewer::backdrop{background:#07140ddd}#photo-viewer form{display:flex;justify-content:flex-end;margin-bottom:9px}#photo-viewer button{border:1px solid #9cae98;border-radius:7px;background:#213a2b;color:#f9f5e8;padding:5px 9px}#large-photo{width:auto;max-width:100%;height:auto;max-height:72vh;margin:auto;object-fit:contain;border-radius:6px}#photo-caption{text-align:center;font-size:.9rem;margin:8px 0 2px}
+
+/* Day photo cards stay visible at narrow widths, independent of the gallery section. */
+.day-photos{grid-column:1 / -1;padding-bottom:2px}
+.day-photos-header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.day-photos-header h4{font-size:.95rem}
+.show-day-photos{padding:4px 9px;background:#eef1e7;border:1px solid var(--line);border-radius:7px;color:var(--ink);font-size:.77rem;font-weight:700}
+.day-photos-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.day-photo-card{min-width:0;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:#f5f3eb}
+.day-photo-trigger,.photo-fallback{display:block;width:100%;padding:0;border:0;aspect-ratio:1.65;background:#dae4d6;color:var(--ink)}
+.day-photo-trigger img{width:100%;height:100%;aspect-ratio:1.65;object-fit:cover}
+.day-photo-trigger:hover img{filter:brightness(.91)}
+.day-photo-trigger:focus-visible{outline-offset:-4px}
+.photo-fallback{display:grid;place-items:center;text-align:center;padding:8px;font-size:.78rem;text-underline-offset:3px}
+.day-photo-caption{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:3px 8px;padding:7px 8px;font-size:.77rem;line-height:1.35;color:var(--ink)}
+.day-photo-caption a{color:var(--accent);font-size:.68rem;white-space:nowrap}
+@media(max-width:650px){.day-photos-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.day-photo-caption{font-size:.70rem}}
+@media print{.show-day-photos{display:none}.day-photo-trigger,.photo-fallback{max-height:160px}}

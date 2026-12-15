@@ -20,3 +20,7 @@ The website is prepared for public sharing and contains no booking confirmation 
 Mac destination requested:
 
 `/Users/yx296/Documents/DesktopOrganizer/Personal/projects/December_2026_Yellowstone_Grand_Teton_Trip`
+
+## Save external photo references locally
+
+Run `python3 download_photos.py` from this project folder. To start with the Yellowstone examples, run `python3 download_photos.py --days 4 5`. Successful downloads are saved in `assets/` and referenced in `trip.js`; unavailable sources remain external. Review each photo's usage permissions and attribution before committing downloaded copies to a public repository.
