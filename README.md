@@ -1,0 +1,1 @@
+# December_2026_Yellowstone_Grand_Teton_Trip
