@@ -327,11 +327,12 @@ const dayPhotos = [
   },
   {
    "title": {
-    "en": "Moose Ponds · trail footbridge",
-    "zh": "Moose Ponds · 步道小桥"
+    "en": "Moose Ponds · trail view",
+    "zh": "Moose Ponds · 步道风景"
    },
-   "url": "https://hiiker-production-public.s3.eu-west-1.amazonaws.com/6zvkoigco9dv0brmocw3dravp6fp",
-   "source": "https://hiiker.app/hikes/wyoming/teton-county/moose-ponds-trail"
+   "url": "https://d2exd72xrrp1s7.cloudfront.net/www/000/1k7/1i/1i88g76vx4rpk4twk45dnmva64skgjdup-uhi67454646/0?width=768&height=576&crop=true",
+   "source": "https://www.komoot.com/highlight/5907934",
+   "local": "assets/reference-ef6002405314dd61.jpg"
   },
   {
    "title": {
@@ -497,11 +498,13 @@ const dayPhotos = [
   },
   {
    "title": {
-    "en": "Firehole BBQ · brisket and ribs (seasonal)",
-    "zh": "Firehole BBQ · 牛胸肉与排骨（季节性）"
+    "en": "Firehole BBQ · BBQ plate (seasonal)",
+    "zh": "Firehole BBQ · 烧烤拼盘（季节性）"
    },
-   "url": "https://food.fnr.sndimg.com/content/dam/images/food/fullset/2018/11/8/0/DVSP79_Brisket-and-Ribs-Plate_s4x3.jpg.rend.hgtvcom.791.594.85.suffix/1541700160206.webp",
-   "source": "https://www.fireholebbqco.com/"
+   "url": "https://cdn.casago.com/uploads/sites/65/firehole-bbq-plate-300x296.jpg",
+   "source": "https://casago.com/yellowstone/restaurants/firehole-bar-b-que-co",
+   "backup": "https://cdn.casago.com/uploads/sites/65/firehole-bbq-exterior-1024x768.jpg",
+   "local": "assets/reference-5d48a36a0b9f7506.jpg"
   },
   {
    "title": {
@@ -648,11 +651,13 @@ const dayPhotos = [
   },
   {
    "title": {
-    "en": "Slough Creek · valley landscape",
-    "zh": "Slough Creek · 河谷"
+    "en": "Slough Creek Trail · winter skiers",
+    "zh": "Slough Creek 步道 · 冬季滑雪"
    },
-   "url": "https://img.pinecliffresort.net/d45/2503/1334765483.webp",
-   "source": "https://pinecliffresort.net/campgrounds-rv-parks/slough-creek-campground"
+   "url": "https://npgallery.nps.gov/GetAsset/48e997bc-48c1-4e82-af96-72dd471fd862/proxymdres.jpg?",
+   "source": "https://npgallery.nps.gov/AssetDetail/48e997bc-48c1-4e82-af96-72dd471fd862",
+   "backup": "https://npgallery.nps.gov/GetAsset/48e997bc-48c1-4e82-af96-72dd471fd862/proxylores.jpg?",
+   "local": "assets/reference-5ffcf32c55423074.jpg"
   },
   {
    "title": {
@@ -782,11 +787,13 @@ const dayPhotos = [
   },
   {
    "title": {
-    "en": "Tacos El Gordo · tacos",
-    "zh": "Tacos El Gordo · 塔可"
+    "en": "Tacos El Gordo · adobada tacos",
+    "zh": "Tacos El Gordo · 腌猪肉塔可"
    },
-   "url": "https://cdn.res-menu.net/tacos-el-gordo-las-vegas/photo-5.jpg",
-   "source": "https://tacoselgordobc.com/menu/"
+   "url": "https://lasvegasthenandnow.com/wp-content/uploads/2021/07/Adobada-Tacos-El-Gordo-Taco-1024x768.jpg",
+   "source": "https://lasvegasthenandnow.com/how-to-order-at-tacos-el-gordo-las-vegas-a-look-at-the-tacos/",
+   "backup": "https://lasvegasthenandnow.com/wp-content/uploads/2021/07/Steak-Taco-at-Tacos-El-Gordo-Las-Vegas-1024x1024.jpg",
+   "local": "assets/reference-33a784751002c872.jpg"
   },
   {
    "title": {
@@ -810,11 +817,12 @@ const dayPhotos = [
   },
   {
    "title": {
-    "en": "Molly Tea · jasmine milk tea",
-    "zh": "茉莉奶白 · 茉莉奶茶"
+    "en": "Molly Tea · jasmine tea (Houston store)",
+    "zh": "茉莉奶白 · 茉莉鲜奶茶（休斯敦门店）"
    },
-   "url": "https://mollyteaatl.com/images/1-molinaibai-4026-min-cropped.jpg",
-   "source": "https://usa.mollytea.com/store-map-address-search/"
+   "url": "https://images.axios.com/KRMwy61TV7BsmCamTzeN4rVDLcw=/0x963:5712x4176/1366x768/2026/02/11/1770833807420.jpeg",
+   "source": "https://www.axios.com/local/houston/2026/02/13/houston-molly-tea-review",
+   "local": "assets/reference-2d0da82b2de09ca7.jpg"
   },
   {
    "title": {
