@@ -1,5 +1,7 @@
 # December 2026 Yellowstone & Grand Teton Trip
 
+**Live site:** https://haomingshi98.github.io/December_2026_Yellowstone_Grand_Teton_Trip/
+
 A bilingual static trip site based on the provided itinerary. It runs without dependencies or an internet connection after download. External maps, menus and official updates require an internet connection.
 
 - Open `index.html` to preview.
@@ -13,7 +15,7 @@ Suggested repository slug: `December_2026_Yellowstone_Grand_Teton_Trip` under `H
 
 1. Create or choose a repository in your account. Copy the **contents** of this folder to the repository root, so `index.html`, `trip.js` and `assets/` are at the top level. Commit to `main`.
 2. In **Settings → Pages**, choose **Deploy from a branch**, then **main** and **/ (root)**.
-3. Once deployment succeeds, GitHub shows the live URL in Pages settings.
+3. Once deployment succeeds, the site is live at https://haomingshi98.github.io/December_2026_Yellowstone_Grand_Teton_Trip/ (also shown in Pages settings).
 
 ### Updating the live site
 
