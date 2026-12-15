@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#122819">
+<meta name="description" content="A bilingual December itinerary for Grand Teton, Yellowstone and Las Vegas, with winter route notes, map pins and photo references.">
+<title>December 2026 Yellowstone &amp; Grand Teton Trip</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="trip.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-en="Skip to content" data-zh="跳到正文">Skip to content</a>
+<header class="mast">
+  <div class="frame mast-inner">
+    <a href="#top" class="brand"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="m3 23 9-15 4 7 3-5 8 13H3Z"/><path d="m9 14 3 2 2-2m3 6 2-2 2 2"/></svg><span data-en="Winter Out West" data-zh="冬日西行">Winter Out West</span></a>
+    <nav aria-label="Sections">
+      <a href="#itinerary" data-en="Itinerary" data-zh="每日行程">Itinerary</a>
+      <a href="#map" data-en="Map" data-zh="地图">Map</a>
+      <a href="#photos" data-en="Photos" data-zh="照片">Photos</a>
+    </nav>
+    <div class="language" aria-label="Language / 语言"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="zh" aria-pressed="false">中文</button></div>
+  </div>
+</header>
+<main id="main">
+<section class="hero" id="top">
+ <div class="hero-copy">
+  <div class="hero-text">
+   <p class="eyebrow"><span class="dot"></span><span data-en="DECEMBER 20–30, 2026" data-zh="2026 年 12 月 20–30 日">DECEMBER 20–30, 2026</span></p>
+   <h1 data-en="Winter out west." data-zh="冬日西行">Winter out west.</h1>
+   <p class="hero-sub" data-en="Grand Teton snow trails, Yellowstone’s winter wildlife, and a few slow days in Las Vegas." data-zh="走大提顿雪地步道，去黄石找狼，再到拉斯维加斯慢慢玩。">Grand Teton snow trails, Yellowstone’s winter wildlife, and a few slow days in Las Vegas.</p>
+   <div class="hero-actions"><a class="button primary" href="#itinerary" data-en="Explore the itinerary ↓" data-zh="查看每日行程 ↓">Explore the itinerary ↓</a><a class="button ghost" href="#map" data-en="Open route map ↗" data-zh="打开路线地图 ↗">Open route map ↗</a></div>
+  </div>
+ </div>
+ <figure class="hero-art"><img src="assets/tetons.webp" alt="The Teton Range seen from Mountain View Turnout" fetchpriority="high" data-alt-en="The Teton Range seen from Mountain View Turnout" data-alt-zh="从 Mountain View 观景点望向大提顿群峰"><figcaption><span class="dot"></span><span data-en="Mountain View Turnout · reference photo" data-zh="Mountain View Turnout · 参考照片">Mountain View Turnout · reference photo</span></figcaption></figure>
+</section>
+<div class="frame snapshot" aria-label="Trip regions">
+ <a href="#day-1" data-jump="1"><span class="snapshot-date">DEC 20–22</span><strong data-en="Jackson & Grand Teton" data-zh="杰克逊与大提顿">Jackson & Grand Teton</strong><span aria-hidden="true">↗</span></a>
+ <a href="#day-4" data-jump="4"><span class="snapshot-date">DEC 23–27</span><strong data-en="Yellowstone & Gardiner" data-zh="黄石与加德纳">Yellowstone & Gardiner</strong><span aria-hidden="true">↗</span></a>
+ <a href="#day-9" data-jump="9"><span class="snapshot-date">DEC 28–30</span><strong data-en="Las Vegas" data-zh="拉斯维加斯">Las Vegas</strong><span aria-hidden="true">↗</span></a>
+</div>
+<section class="frame section" id="itinerary" aria-labelledby="itinerary-title">
+ <div class="section-heading"><div><p class="eyebrow" data-en="BY DAY" data-zh="按天查看">BY DAY</p><h2 id="itinerary-title" data-en="The itinerary" data-zh="每日行程">The itinerary</h2></div><p data-en="Open a day for trail notes, stops, meals, and links." data-zh="展开每天，查看步道、景点、餐饮与相关链接。">Open a day for trail notes, stops, meals, and links.</p></div>
+ <div class="filters" id="day-filters" aria-label="Filter days"></div>
+ <div id="days" class="days"></div>
+ <noscript><p>Enable JavaScript to view the bilingual itinerary and maps. 请启用 JavaScript 查看双语行程与地图。</p></noscript>
+</section>
+<section class="map-section section" id="map" aria-labelledby="map-title">
+ <div class="frame">
+  <div class="section-heading"><div><p class="eyebrow" data-en="PINS & WINTER ACCESS" data-zh="坐标与冬季通行">PINS & WINTER ACCESS</p><h2 id="map-title" data-en="Know the route" data-zh="路线与地图">Know the route</h2></div><p data-en="This is a route overview. For turn-by-turn navigation, use the map links and verify park roads first." data-zh="示意图用于了解路线。实际导航请打开地图链接，先核对公园实时道路。">This is a route overview. For turn-by-turn navigation, use the map links and verify park roads first.</p></div>
+  <div class="map-grid">
+   <div class="schematic">
+    <div class="map-kicker" data-en="ROUTE OVERVIEW · NOT TO SCALE" data-zh="路线示意 · 不按比例">ROUTE OVERVIEW · NOT TO SCALE</div>
+    <svg viewBox="0 0 540 462" role="img" aria-labelledby="route-svg-title">
+     <title id="route-svg-title">Winter routes through Jackson, West Yellowstone, and Gardiner</title>
+     <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#344a38" stroke-width=".7"/></pattern></defs>
+     <path d="M0 0H540V462H0Z" fill="url(#grid)"/>
+     <path d="M228 110h257v217H252l-24-62Z" class="park-outline"/>
+     <path d="M194 327h108v89H195Z" class="park-outline"/>
+     <path d="M230 414 117 345 75 265 160 228 111 136 159 63 248 48 302 118" class="route-road"/>
+     <path d="M302 118 324 151 387 151 448 168" class="route-road"/>
+     <path d="M160 228 237 244 307 269" class="route-coach"/>
+     <path d="M230 414 235 370 234 348" class="route-road"/>
+     <circle class="pin-road" cx="230" cy="414" r="6"/><circle class="pin-road" cx="160" cy="228" r="6"/><circle class="pin-road" cx="159" cy="63" r="6"/><circle class="pin-road" cx="302" cy="118" r="6"/><circle class="pin-road" cx="448" cy="168" r="6"/><circle class="pin-coach" cx="307" cy="269" r="6"/><circle class="pin-road" cx="235" cy="370" r="6"/>
+     <text x="171" y="62" data-en="Bozeman" data-zh="博兹曼">Bozeman</text>
+     <text x="317" y="115" data-en="Gardiner" data-zh="加德纳">Gardiner</text>
+     <text x="435" y="194" text-anchor="end" data-en="Lamar Valley" data-zh="拉马尔山谷">Lamar Valley</text>
+     <text x="252" y="213" class="region-label" data-en="YELLOWSTONE" data-zh="黄石国家公园">YELLOWSTONE</text>
+     <text x="145" y="211" text-anchor="end" data-en="West Yellowstone" data-zh="西黄石">West Yellowstone</text>
+     <text x="320" y="270" data-en="Old Faithful" data-zh="老忠实间歇泉">Old Faithful</text>
+     <text x="251" y="374" data-en="Grand Teton" data-zh="大提顿">Grand Teton</text>
+     <text x="245" y="419" data-en="Jackson" data-zh="杰克逊">Jackson</text>
+     <text x="53" y="311" class="region-label" data-en="IDAHO" data-zh="爱达荷州">IDAHO</text>
+    </svg>
+    <div class="legend"><span><i></i><span data-en="Planned road corridor" data-zh="计划自驾走廊">Planned road corridor</span></span><span><i></i><span data-en="Guided snowcoach" data-zh="雪地巴士路线">Guided snowcoach</span></span></div>
+    <div class="status-links" id="road-links"></div>
+   </div>
+   <div class="pin-panel">
+    <label for="region-select" data-en="Map pins" data-zh="地图坐标">Map pins</label><select id="region-select"></select>
+    <div id="pins" class="pin-list"></div>
+    <p id="copy-status" class="copy-status" role="status"></p>
+   </div>
+  </div>
+ </div>
+</section>
+<section id="photos" class="frame section" aria-labelledby="photos-title">
+ <div class="section-heading"><div><p class="eyebrow" data-en="SCOUTING THE STOPS" data-zh="景点参考">SCOUTING THE STOPS</p><h2 id="photos-title" data-en="Photo notes" data-zh="照片笔记">Photo notes</h2></div><p data-en="Reference images from the supplied itinerary screenshots. Some show summer access or scenery." data-zh="图片来自行程提供的截图，仅供取景参考，部分为暖季画面。">Reference images from the supplied itinerary screenshots. Some show summer access or scenery.</p></div>
+ <div id="gallery" class="gallery"></div>
+</section>
+<dialog id="photo-viewer" aria-labelledby="photo-caption">
+ <form method="dialog"><button type="submit" aria-label="Close photo" data-en="Close ✕" data-zh="关闭 ✕">Close ✕</button></form>
+ <figure><img id="large-photo" alt=""><figcaption id="photo-caption"></figcaption></figure>
+</dialog>
+</main>
+<footer class="footer"><div class="frame footer-inner"><div><strong data-en="Winter Out West" data-zh="冬日西行">Winter Out West</strong><p data-en="December 2026 · Wyoming / Montana / Nevada" data-zh="2026 年 12 月 · 怀俄明／蒙大拿／内华达">December 2026 · Wyoming / Montana / Nevada</p></div><a href="#top" data-en="Back to top ↑" data-zh="回到顶部 ↑">Back to top ↑</a></div></footer>
+</body>
+</html>
