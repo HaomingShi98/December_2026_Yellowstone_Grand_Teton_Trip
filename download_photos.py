@@ -18,11 +18,19 @@ def extension(data):
         return "png"
     if data.startswith(b"RIFF") and data[8:12] == b"WEBP":
         return "webp"
+    if data[4:12] in (b"ftypavif", b"ftypavis"):
+        return "avif"
+    if data.startswith((b"GIF87a", b"GIF89a")):
+        return "gif"
     return None
 
 def download(card):
+    reasons = []
     for url in (card.get("url"), card.get("backup")):
-        if not url or not url.startswith("https://"):
+        if not url:
+            continue
+        if not url.startswith("https://"):
+            reasons.append(f"{url[:70]}: not an https:// link")
             continue
         stem = "reference-" + hashlib.sha256(url.encode()).hexdigest()[:16]
         for path in (ROOT / "assets").glob(stem + ".*"):
@@ -32,13 +40,20 @@ def download(card):
             request = Request(url, headers={"User-Agent": "Trip photo downloader/1.0"})
             with urlopen(request, timeout=8) as response:
                 data = response.read(MAX_BYTES + 1)
+                content_type = response.headers.get("Content-Type", "unknown")
             ext = extension(data)
-            if ext and len(data) <= MAX_BYTES:
+            if len(data) > MAX_BYTES:
+                reasons.append(f"{url[:70]}: larger than 12 MB")
+            elif not ext:
+                reasons.append(f"{url[:70]}: not a JPG/PNG/WebP/AVIF/GIF image "
+                               f"(server sent {content_type})")
+            else:
                 path = ROOT / "assets" / f"{stem}.{ext}"
                 path.write_bytes(data)
                 return card, path.relative_to(ROOT).as_posix()
-        except (OSError, ValueError):
-            pass
+        except (OSError, ValueError) as error:
+            reasons.append(f"{url[:70]}: {error}")
+    card["_reasons"] = reasons
     return card, None
 
 def main():
@@ -57,10 +72,13 @@ def main():
     with ThreadPoolExecutor(max_workers=6) as pool:
         for card, local in pool.map(download, cards):
             if local:
+                card.pop("_reasons", None)
                 card["local"] = local
                 saved += 1
             else:
                 print(f"Kept remote reference: {card['title']['en']}")
+                for reason in card.pop("_reasons", []):
+                    print(f"    {reason}")
     if saved:
         path.write_text(head + MARKER + json.dumps(days, ensure_ascii=False, indent=1) + ";\n")
     print(f"Saved {saved}/{len(cards)} selected remote photo cards locally.")

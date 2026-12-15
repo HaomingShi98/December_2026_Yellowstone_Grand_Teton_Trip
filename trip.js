@@ -118,7 +118,8 @@ const dayPhotos = [
    },
    "url": "https://architizer-prod.imgix.net/media/1498061880255CLB_Gensler-Jackson_Hole_Airport2-6256.jpg?auto=format%2Ccompress&cs=strip&q=60&w=1680",
    "source": "https://www.jacksonhole.com/environment",
-   "backup": "https://www.datocms-assets.com/50871/1632326196-winter-air-air-09.jpg?fit=crop&h=480&w=640"
+   "backup": "https://www.datocms-assets.com/50871/1632326196-winter-air-air-09.jpg?fit=crop&h=480&w=640",
+   "local": "assets/reference-b3af7e24469f0d91.jpg"
   },
   {
    "title": {
@@ -126,7 +127,8 @@ const dayPhotos = [
     "zh": "Wyoming Inn · 酒店外观"
    },
    "url": "https://assets.simpleviewinc.com/simpleview/image/upload/crm/wyoming/27737-3753-9765_1e231fb2-fcdf-7a31-218ccbbcfbcc5f20.jpg",
-   "source": "https://travelwyoming.com/listing/wyoming-inn-of-jackson-hole/1464/"
+   "source": "https://travelwyoming.com/listing/wyoming-inn-of-jackson-hole/1464/",
+   "local": "assets/reference-07ab2d4b26752ae2.jpg"
   },
   {
    "title": {
@@ -134,7 +136,8 @@ const dayPhotos = [
     "zh": "Albertsons · 杰克逊门店"
    },
    "url": "https://dynl.mktgcdn.com/p/SwibaPZd0Kwm6dTves-WcVNWhT-TsIZlYWc5_ugMvdo/600x450.jpg",
-   "source": "https://local.albertsons.com/wy/jackson/105-buffalo-way.html"
+   "source": "https://local.albertsons.com/wy/jackson/105-buffalo-way.html",
+   "local": "assets/reference-61ababe3fc4de1a1.jpg"
   },
   {
    "title": {
@@ -142,7 +145,8 @@ const dayPhotos = [
     "zh": "Cream + Sugar · 本地冰淇淋"
    },
    "url": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/98141/best-seller-artisan-ice-cream-6-pints.6659aa2ce26c4218697cfaa427cd9f09.jpg?ixlib=rails-3.1.0",
-   "source": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/98141/best-seller-artisan-ice-cream-6-pints.6659aa2ce26c4218697cfaa427cd9f09.jpg?ixlib=rails-3.1.0"
+   "source": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/98141/best-seller-artisan-ice-cream-6-pints.6659aa2ce26c4218697cfaa427cd9f09.jpg?ixlib=rails-3.1.0",
+   "local": "assets/reference-8126224bd634f56c.jpg"
   },
   {
    "title": {
@@ -150,7 +154,8 @@ const dayPhotos = [
     "zh": "Café Genevieve · 沙拉"
    },
    "url": "https://images.squarespace-cdn.com/content/v1/6213ed76d396833430b2b3cf/67b968b9-0717-46f0-9941-586201f6db9f/Salad.jpg",
-   "source": "https://genevievejh.com/"
+   "source": "https://genevievejh.com/",
+   "local": "assets/reference-37d461ac1d6f04e0.jpg"
   },
   {
    "title": {
@@ -158,7 +163,8 @@ const dayPhotos = [
     "zh": "鹿角酒家 · 菜单参考"
    },
    "url": "https://menu.restaurantguru.com/m7/menu-China-Fun-Restaurant-1.jpg",
-   "source": "https://www.chinafun826.com/menu/"
+   "source": "https://www.chinafun826.com/menu/",
+   "local": "assets/reference-bea0f444d27faece.jpg"
   },
   {
    "title": {
@@ -166,7 +172,8 @@ const dayPhotos = [
     "zh": "Target · 杰克逊门店"
    },
    "url": "https://assets1.progressivegrocer.com/images/v/max_width_1440/files/2023-01/jackson_hole_wyoming.jpg",
-   "source": "https://progressivegrocer.com/behind-targets-physical-store-strategy"
+   "source": "https://progressivegrocer.com/behind-targets-physical-store-strategy",
+   "local": "assets/reference-ca95183dc3d6683e.jpg"
   }
  ],
  [
@@ -176,7 +183,8 @@ const dayPhotos = [
     "zh": "国家马鹿保护区 · 冬季雪橇"
    },
    "url": "https://www.fws.gov/sites/default/files/styles/max_1300x1300/public/2021-09/SleighRides-NatlElkRefuge-WY-LoriIversonUSFWS.jpg?itok=dcNsRNmQ",
-   "source": "https://www.fws.gov/media/sleigh-riding-national-elk-refuge"
+   "source": "https://www.fws.gov/media/sleigh-riding-national-elk-refuge",
+   "local": "assets/reference-5b81e74d4401b913.jpg"
   },
   {
    "title": {
@@ -191,7 +199,8 @@ const dayPhotos = [
     "zh": "Jackson Mercantile · 店面"
    },
    "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/ab/41/21/photo0jpg.jpg?h=1600&s=1&w=1600",
-   "source": "https://www.mapquest.com/us/wyoming/jackson-mercantile-279566203"
+   "source": "https://www.mapquest.com/us/wyoming/jackson-mercantile-279566203",
+   "local": "assets/reference-6aa059ffa36a485a.jpg"
   },
   {
    "title": {
@@ -199,7 +208,8 @@ const dayPhotos = [
     "zh": "BAPP · LA 烤牛排骨"
    },
    "url": "https://static.spotapps.co/spots/86/ff03d97adc441d9a0dc616ae285c4a/full",
-   "source": "https://bappinjh.com/"
+   "source": "https://bappinjh.com/",
+   "local": "assets/reference-343e87062f394323.jpg"
   },
   {
    "title": {
@@ -207,7 +217,8 @@ const dayPhotos = [
     "zh": "Snake River Brewing · 汉堡"
    },
    "url": "https://popmenucloud.com/cdn-cgi/image/width%3D1200%2Cheight%3D1200%2Cfit%3Dscale-down%2Cformat%3Dauto%2Cquality%3D60/cjuolgty/3e84ee2e-5617-45ec-884e-139a2d2db682.jpeg",
-   "source": "https://www.snakeriverbrewing.com/menus/main-menu"
+   "source": "https://www.snakeriverbrewing.com/menus/main-menu",
+   "local": "assets/reference-3e778fa6f76acd83.jpg"
   },
   {
    "title": {
@@ -215,7 +226,8 @@ const dayPhotos = [
     "zh": "Moo’s · 越橘冰淇淋"
    },
    "url": "https://www.thedailymeal.com/img/gallery/the-best-food-and-drink-in-wyoming-for-2019/Wyoming_Best_Ice_Cream_Stand_edit.jpg",
-   "source": "https://www.thedailymeal.com/best-food-drink-wyoming-gallery/"
+   "source": "https://www.thedailymeal.com/best-food-drink-wyoming-gallery/",
+   "local": "assets/reference-c49c97b6fba0f3bd.jpg"
   }
  ],
  [
@@ -226,7 +238,8 @@ const dayPhotos = [
    },
    "url": "https://www.themandagies.com/wp-content/uploads/2020/01/Taggart-Lake-Trail-Snowshoeing-Grand-Teton-The-Mandagies-47-725x483.jpg",
    "source": "https://www.themandagies.com/taggart-lake-trail-snowshoeing/",
-   "backup": "https://afar.brightspotcdn.com/dims4/default/a009a9c/2147483647/strip/true/crop/2400x1600%2B0%2B1/resize/1800x1200%21/quality/90/?url=https%3A%2F%2Fk3-prod-afar-media.s3.us-west-2.amazonaws.com%2Fbrightspot%2F08%2F48%2F1e88b4d843dcae9100307fd89003%2Ftaggart-lake-snowshoeing-jackson-hole-photo-courtesy-of-visit-jackson-hole.jpg"
+   "backup": "https://afar.brightspotcdn.com/dims4/default/a009a9c/2147483647/strip/true/crop/2400x1600%2B0%2B1/resize/1800x1200%21/quality/90/?url=https%3A%2F%2Fk3-prod-afar-media.s3.us-west-2.amazonaws.com%2Fbrightspot%2F08%2F48%2F1e88b4d843dcae9100307fd89003%2Ftaggart-lake-snowshoeing-jackson-hole-photo-courtesy-of-visit-jackson-hole.jpg",
+   "local": "assets/reference-02d1029256c1d879.jpg"
   },
   {
    "title": {
@@ -249,7 +262,8 @@ const dayPhotos = [
    },
    "url": "https://images.squarespace-cdn.com/content/v1/5d3b81294cc35f00018be9fd/1601423717221-DKZ0KAGHEP5ZEQC8FX5C/Snake%2BRiver%2BOverlook%2BGrand%2BTeton%2BPhotography",
    "source": "https://www.brettdeacon.com/photo/first-light-snake-river-overlook/",
-   "backup": "https://www.brettdeacon.com/images/xl/_DSC5079_tonemapped_DxO.jpg"
+   "backup": "https://www.brettdeacon.com/images/xl/_DSC5079_tonemapped_DxO.jpg",
+   "local": "assets/reference-81acdccefae85b04.jpg"
   },
   {
    "title": {
@@ -292,7 +306,8 @@ const dayPhotos = [
     "zh": "Colter Bay · 湖滨步道"
    },
    "url": "https://www.nps.gov/common/uploads/cropped_image/primary/36AA0C4D-9EB3-1581-A906F3DA48774092.jpg?mode=crop&quality=90&width=1600",
-   "source": "https://www.nps.gov/places/000/colter-bay-lakeshore-trail.htm"
+   "source": "https://www.nps.gov/places/000/colter-bay-lakeshore-trail.htm",
+   "local": "assets/reference-a53ad5d5162900c3.jpg"
   },
   {
    "title": {
@@ -307,7 +322,8 @@ const dayPhotos = [
     "zh": "Hidden Falls · 瀑布"
    },
    "url": "https://i0.wp.com/wanderfulplans.com/wp-content/uploads/2023/04/grand-teton-hidden-falls.jpg?resize=768%2C1024&ssl=1",
-   "source": "https://wanderfulplans.com/3-days-in-both-grand-teton-and-yellowstone-national-parks/"
+   "source": "https://wanderfulplans.com/3-days-in-both-grand-teton-and-yellowstone-national-parks/",
+   "local": "assets/reference-6451c12be22439ea.jpg"
   },
   {
    "title": {
@@ -323,7 +339,8 @@ const dayPhotos = [
     "zh": "Grand View Point · 山景"
    },
    "url": "https://home.nps.gov/common/uploads/cropped_image/primary/F4D617A8-A8D3-8A6A-5157807566A48BC2.jpg?mode=crop&quality=90&width=1300",
-   "source": "https://home.nps.gov/thingstodo/grandview.htm"
+   "source": "https://home.nps.gov/thingstodo/grandview.htm",
+   "local": "assets/reference-1d610c006095199d.jpg"
   },
   {
    "title": {
@@ -331,7 +348,8 @@ const dayPhotos = [
     "zh": "Signal Mountain · 山顶"
    },
    "url": "https://www.touropia.com/gfx/b/2021/08/signal_mountain_summit_road.jpg",
-   "source": "https://www.touropia.com/things-to-do-in-grand-teton-national-park/"
+   "source": "https://www.touropia.com/things-to-do-in-grand-teton-national-park/",
+   "local": "assets/reference-c71f498465ab9266.jpg"
   },
   {
    "title": {
@@ -354,7 +372,8 @@ const dayPhotos = [
    },
    "url": "https://i.shgcdn.com/4058e5e4-6b0e-4aa7-a0c1-87ab686ea173/-/format/auto/-/preview/3000x3000/-/quality/lighter/",
    "source": "https://www.snakeriverroastingco.com/pages/location-cafe",
-   "backup": "https://www.snakeriverroastingco.com/cdn/shop/files/Resized_Grid_Images5_1080x1080_crop_center.png?v=1676570925"
+   "backup": "https://www.snakeriverroastingco.com/cdn/shop/files/Resized_Grid_Images5_1080x1080_crop_center.png?v=1676570925",
+   "local": "assets/reference-d09c52709011dc06.jpg"
   },
   {
    "title": {
@@ -362,7 +381,8 @@ const dayPhotos = [
     "zh": "Persephone Bakery · 早餐三明治"
    },
    "url": "https://persephonebakery.com/cdn/shop/files/Masonry_Egg_Sandwich_1440x640%402x.jpg?v=1708189386",
-   "source": "https://persephonebakery.com/"
+   "source": "https://persephonebakery.com/",
+   "local": "assets/reference-d03bace8de28ba44.jpg"
   },
   {
    "title": {
@@ -370,7 +390,8 @@ const dayPhotos = [
     "zh": "Annie’s Thai · 醉面"
    },
    "url": "https://imagedelivery.net/9lr8zq_Jvl7h6OFWqEi9IA/8b0cc7eb-5a7c-4102-630e-3dbc19144800/public",
-   "source": "https://www.anniesthaikitchen.com/"
+   "source": "https://www.anniesthaikitchen.com/",
+   "local": "assets/reference-775d42605f1ef3f3.jpg"
   },
   {
    "title": {
@@ -378,7 +399,8 @@ const dayPhotos = [
     "zh": "Glorietta · 意面"
    },
    "url": "https://www.thedailymeal.com/img/gallery/the-best-food-and-drink-in-wyoming-for-2019/11-wyoming-glorietta.jpg",
-   "source": "https://www.gloriettajackson.com/"
+   "source": "https://www.gloriettajackson.com/",
+   "local": "assets/reference-99db85ad9e20b1b4.jpg"
   },
   {
    "title": {
@@ -386,7 +408,8 @@ const dayPhotos = [
     "zh": "杰克逊历史博物馆 · 展览"
    },
    "url": "https://images.squarespace-cdn.com/content/v1/629906b303dd78021f3dbb33/c888add2-d722-4ca3-91e3-02aadd333cac/4720-001-00_JHHM_2024AV39-266.jpg",
-   "source": "https://www.acmwy.com/projects-1/jackson-hole-history-museum"
+   "source": "https://www.acmwy.com/projects-1/jackson-hole-history-museum",
+   "local": "assets/reference-9934c84962430b9d.jpg"
   },
   {
    "title": {
@@ -394,7 +417,8 @@ const dayPhotos = [
     "zh": "CocoLove / Atelier Ortega · 巧克力"
    },
    "url": "https://www.atelierortegachocolates.com/uploads/6/5/2/9/6529295/s879918867889213895_p40_i3_w672.jpeg",
-   "source": "https://www.atelierortegachocolates.com/store/p40/Chocolate_Covered_Espresso_Beans.html"
+   "source": "https://www.atelierortegachocolates.com/store/p40/Chocolate_Covered_Espresso_Beans.html",
+   "local": "assets/reference-3f007ab6ba85c4f3.jpg"
   },
   {
    "title": {
@@ -402,7 +426,8 @@ const dayPhotos = [
     "zh": "Southcable Café · 菜单参考"
    },
    "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/62/9b/ec/southcable-cafe.jpg?h=400&s=1&w=500",
-   "source": "https://www.tripadvisor.com.br/Restaurant_Review-g60562-d12591833-Reviews-Southcable_Cafe-Teton_Village_Jackson_Hole_Wyoming.html"
+   "source": "https://www.tripadvisor.com.br/Restaurant_Review-g60562-d12591833-Reviews-Southcable_Cafe-Teton_Village_Jackson_Hole_Wyoming.html",
+   "local": "assets/reference-540bfa2481a8ae45.jpg"
   },
   {
    "title": {
@@ -410,7 +435,8 @@ const dayPhotos = [
     "zh": "Café 6311 · 早餐柜台"
    },
    "url": "https://www.datocms-assets.com/50871/1704821416-nc-010524-foodtour-2426.jpg",
-   "source": "https://www.jacksonhole.com/dining/cafe-6311"
+   "source": "https://www.jacksonhole.com/dining/cafe-6311",
+   "local": "assets/reference-ddd64a0fa4184f6b.jpg"
   },
   {
    "title": {
@@ -418,7 +444,8 @@ const dayPhotos = [
     "zh": "Corsa · 烤炉披萨参考"
    },
    "url": "https://images.happycow.net/venues/1024/18/57/hcmp185756_1852442.jpeg",
-   "source": "https://www.corsajh.com/"
+   "source": "https://www.corsajh.com/",
+   "local": "assets/reference-a3623fa393f5e569.jpg"
   },
   {
    "title": {
@@ -426,7 +453,8 @@ const dayPhotos = [
     "zh": "Thai Plate · 餐厅参考"
    },
    "url": "https://images.happycow.net/venues/1024/20/06/hcmp200630_2215051.jpeg",
-   "source": "https://www.google.com/maps/search/?api=1&query=Thai+Plate+Jackson+Wyoming"
+   "source": "https://www.google.com/maps/search/?api=1&query=Thai+Plate+Jackson+Wyoming",
+   "local": "assets/reference-7790094b3ca68d28.jpg"
   }
  ],
  [
@@ -436,7 +464,8 @@ const dayPhotos = [
     "zh": "西黄石 · 雪中街景"
    },
    "url": "https://destinationyellowstone.com/wp-content/uploads/media/Madison-Ave-West-Yellowstone-MT_courtesy-of-West-Yellowstone-Chamber-1024x683.jpg",
-   "source": "https://destinationyellowstone.com/winter-family-fun-in-west-yellowstone/"
+   "source": "https://destinationyellowstone.com/winter-family-fun-in-west-yellowstone/",
+   "local": "assets/reference-8a0ef1d0fb4b3b30.jpg"
   },
   {
    "title": {
@@ -445,7 +474,8 @@ const dayPhotos = [
    },
    "url": "https://cdn.westyellowstonenet.com/images/content/1268_3072_West_Yellowstone_Zoo_lg.jpg",
    "source": "https://www.grizzlydiscoveryctr.org/animals/wolves",
-   "backup": "https://camperchronicles.com/wp-content/uploads/2022/06/aimg_1088.jpg"
+   "backup": "https://camperchronicles.com/wp-content/uploads/2022/06/aimg_1088.jpg",
+   "local": "assets/reference-c50fee17e728ed4f.jpg"
   },
   {
    "title": {
@@ -453,7 +483,8 @@ const dayPhotos = [
     "zh": "熊狼探索中心 · 灰熊"
    },
    "url": "https://cdn.givecloud.co/s/files/2/0000/1040/files/rip-9_1280x960.jpg",
-   "source": "https://www.grizzlydiscoveryctr.org/visit"
+   "source": "https://www.grizzlydiscoveryctr.org/visit",
+   "local": "assets/reference-741fdf9252d2897e.jpg"
   },
   {
    "title": {
@@ -461,7 +492,8 @@ const dayPhotos = [
     "zh": "Starlite Yellowstone · 酒店外观"
    },
    "url": "https://stories.hilton.com/uploads/2025/09/Starlite-Yellowstone-Tapestry-Collection-by-Hilton-Exterior.jpeg",
-   "source": "https://stories.hilton.com/releases/starlite-yellowstone-tapestry-collection-by-hilton-now-open"
+   "source": "https://stories.hilton.com/releases/starlite-yellowstone-tapestry-collection-by-hilton-now-open",
+   "local": "assets/reference-0de3009063cf11ba.jpg"
   },
   {
    "title": {
@@ -477,7 +509,8 @@ const dayPhotos = [
     "zh": "Espresso & Ice Cream House · 冰淇淋"
    },
    "url": "https://d3fphkxyf5o5bm.cloudfront.net/image-resize/format%3Dwebp%2Cw%3D720/QwRY54Li1HMwD7oNfqAHGusHlGQeBTQS1zZJYSdVX4",
-   "source": "https://www.thetakeout.com/food/espresso-and-ice-cream-house-west-yellowstone/"
+   "source": "https://www.thetakeout.com/food/espresso-and-ice-cream-house-west-yellowstone/",
+   "local": "assets/reference-46b772f24a940da1.webp"
   }
  ],
  [
@@ -488,7 +521,8 @@ const dayPhotos = [
    },
    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Old_Faithful_Geyser_from_Observation_Point_%2849522587816%29.jpg",
    "source": "https://commons.wikimedia.org/wiki/File%3AOld_Faithful_Geyser_from_Observation_Point_%2849522587816%29.jpg",
-   "backup": "https://www.yellowstonenationalparklodges.com/content/uploads/2019/12/32523127378_3fcb1f9a0b_k.jpg"
+   "backup": "https://www.yellowstonenationalparklodges.com/content/uploads/2019/12/32523127378_3fcb1f9a0b_k.jpg",
+   "local": "assets/reference-58bf40e20a70b06a.jpg"
   },
   {
    "title": {
@@ -496,7 +530,8 @@ const dayPhotos = [
     "zh": "黄石 · 冬季雪地巴士"
    },
    "url": "https://images.squarespace-cdn.com/content/v1/627527b3cbb8af69cc61a944/ca41401f-f29b-426e-be5c-d8817487f728/West-Yellowstone-Snowcoach-Winter.jpg?format=2500w",
-   "source": "https://www.yellowstonevacations.com/tour/west-yellowstone-snowcoach-tours/"
+   "source": "https://www.yellowstonevacations.com/tour/west-yellowstone-snowcoach-tours/",
+   "local": "assets/reference-b77c4508145686ef.jpg"
   },
   {
    "title": {
@@ -504,7 +539,8 @@ const dayPhotos = [
     "zh": "Running Bear · 山核桃肉桂卷"
    },
    "url": "https://roadfood.com/.image/w_1200%2Ch_675%2Cg_auto%2Cc_fill/MTM6MDAwMDAwMDAwMDI3MTYw/7e593b90-6a95-4ff0-9092-ccb84ec78a39-e1533081464278.jpeg",
-   "source": "https://roadfood.com/restaurants/running-bear-pancake-house"
+   "source": "https://roadfood.com/restaurants/running-bear-pancake-house",
+   "local": "assets/reference-a24ce140900f8232.jpg"
   },
   {
    "title": {
@@ -512,7 +548,8 @@ const dayPhotos = [
     "zh": "Geyser Grill · 餐厅"
    },
    "url": "https://www.yellowstonenationalparklodges.com/content/uploads/2017/04/Old-Faithful-Snow-Lodge-Geyser-Grill.jpg",
-   "source": "https://www.yellowstonenationalparklodges.com/restaurant/old-faithful-snow-lodge-geyser-grill/"
+   "source": "https://www.yellowstonenationalparklodges.com/restaurant/old-faithful-snow-lodge-geyser-grill/",
+   "local": "assets/reference-35db2700b3270be5.jpg"
   },
   {
    "title": {
@@ -520,7 +557,8 @@ const dayPhotos = [
     "zh": "Obsidian Dining Room · 餐厅内景"
    },
    "url": "https://www.yellowstonenationalparklodges.com/content/uploads/2017/04/Old-Faithful-Snow-Lodge-Dining-Room-1-1024x687.jpg",
-   "source": "https://www.yellowstonenationalparklodges.com/restaurant/old-faithful-snow-lodge-obsidian-dining-room/"
+   "source": "https://www.yellowstonenationalparklodges.com/restaurant/old-faithful-snow-lodge-obsidian-dining-room/",
+   "local": "assets/reference-09f94ec6c73d2383.jpg"
   }
  ],
  [
@@ -530,7 +568,8 @@ const dayPhotos = [
     "zh": "加德纳 · 冬季罗斯福拱门"
    },
    "url": "https://1.bp.blogspot.com/-G_dZKCH94Ok/XF56ajybj9I/AAAAAAAA4kg/0P_AZSpsFoIu4pd4c3p4n0V6gkZK0iSeACKgBGAs/s1600/winter%2Barch.jpg",
-   "source": "https://www.peternoahthomas.com/2019/02/winter-arch.html"
+   "source": "https://www.peternoahthomas.com/2019/02/winter-arch.html",
+   "local": "assets/reference-170575fa0b61d0b2.jpg"
   },
   {
    "title": {
@@ -538,7 +577,8 @@ const dayPhotos = [
     "zh": "Bozeman 温泉 · 泳池"
    },
    "url": "https://www.hotspringslist.com/images/bozeman_hot_springs_usa.webp",
-   "source": "https://bozemanhotsprings.co/pools/"
+   "source": "https://bozemanhotsprings.co/pools/",
+   "local": "assets/reference-079be459de6cfcc6.webp"
   },
   {
    "title": {
@@ -547,7 +587,8 @@ const dayPhotos = [
    },
    "url": "https://media-cdn.tripadvisor.com/media/photo-s/17/f0/8d/0b/img-20190615-wa0004-largejpg.jpg",
    "source": "https://yellowstonehotspringsmt.com/",
-   "backup": "https://www.visitgardinermt.com/media/com_ingallery/cache/picture_3842834183488693046.jpg"
+   "backup": "https://www.visitgardinermt.com/media/com_ingallery/cache/picture_3842834183488693046.jpg",
+   "local": "assets/reference-c21b0f4ad7bd22ce.jpg"
   },
   {
    "title": {
@@ -555,7 +596,8 @@ const dayPhotos = [
     "zh": "Corral Villas · 住宿"
    },
    "url": "https://lirp.cdn-website.com/963b14f6/dms3rep/multi/opt/8YB1MSWnS7e-5GzVefy-Ig-1920w.jpg",
-   "source": "https://www.corralvillas.com/"
+   "source": "https://www.corralvillas.com/",
+   "local": "assets/reference-bb2a5fd2f9f7fca1.jpg"
   },
   {
    "title": {
@@ -563,7 +605,8 @@ const dayPhotos = [
     "zh": "Bozeman Costco · 门店"
    },
    "url": "https://s3-media0.fl.yelpcdn.com/bphoto/Rc7jyPJvqUT-cE5ty0JV9A/l.jpg",
-   "source": "https://www.yelp.com/biz/costco-bozeman-3"
+   "source": "https://www.yelp.com/biz/costco-bozeman-3",
+   "local": "assets/reference-6eb6a08e95765c9a.jpg"
   },
   {
    "title": {
@@ -571,7 +614,8 @@ const dayPhotos = [
     "zh": "Mammoth Hotel Dining Room · 餐厅内景"
    },
    "url": "https://www.yellowstonenationalparklodges.com/content/uploads/2023/11/ynp-mammoth-dining1.jpg",
-   "source": "https://www.yellowstonenationalparklodges.com/restaurant/mammoth-hotel-dining-room/ynp-mammoth-dining1/"
+   "source": "https://www.yellowstonenationalparklodges.com/restaurant/mammoth-hotel-dining-room/ynp-mammoth-dining1/",
+   "local": "assets/reference-4256044a4b60b8d0.jpg"
   },
   {
    "title": {
@@ -579,7 +623,8 @@ const dayPhotos = [
     "zh": "Follow Yer’ Nose BBQ · 烧烤店"
    },
    "url": "https://static.wixstatic.com/media/128e3d_c2eacff776c74adc9f7e7f2d0c422829~mv2.jpg/v1/fill/w_915%2Ch_686%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/128e3d_c2eacff776c74adc9f7e7f2d0c422829~mv2.jpg",
-   "source": "https://www.followyernosebbq.com/"
+   "source": "https://www.followyernosebbq.com/",
+   "local": "assets/reference-bf8121acfc43eab2.jpg"
   }
  ],
  [
@@ -589,7 +634,8 @@ const dayPhotos = [
     "zh": "拉马尔山谷 · 冬季风景"
    },
    "url": "https://www.gonomad.com/wp-content/uploads/2020/10/Lamar-Valley.jpg",
-   "source": "https://www.nps.gov/places/000/lamar-valley-predators-and-prey.htm"
+   "source": "https://www.nps.gov/places/000/lamar-valley-predators-and-prey.htm",
+   "local": "assets/reference-96b2e3e716e8ec37.jpg"
   },
   {
    "title": {
@@ -597,7 +643,8 @@ const dayPhotos = [
     "zh": "猛犸温泉 · 冬季台地"
    },
    "url": "https://a-us.storyblok.com/f/1017207/4000x5000/74fe4a65ed/45_brynn-pedrick-xf64x7otirg-unsplash-copy.jpg",
-   "source": "https://www.wildsam.com/stories/winter-yellowstone-national-park"
+   "source": "https://www.wildsam.com/stories/winter-yellowstone-national-park",
+   "local": "assets/reference-9cae2be20c5c7bec.jpg"
   },
   {
    "title": {
@@ -613,7 +660,8 @@ const dayPhotos = [
     "zh": "熊狼探索中心 · 看狼备选"
    },
    "url": "https://cdn.westyellowstonenet.com/images/content/1268_3072_West_Yellowstone_Zoo_lg.jpg",
-   "source": "https://www.grizzlydiscoveryctr.org/animals/wolves"
+   "source": "https://www.grizzlydiscoveryctr.org/animals/wolves",
+   "local": "assets/reference-c50fee17e728ed4f.jpg"
   }
  ],
  [
@@ -623,7 +671,8 @@ const dayPhotos = [
     "zh": "Astoria 温泉公园 · 温泉池"
    },
    "url": "https://www.stjohns.health/images/events/Astoria-Hot-Springs.jpg",
-   "source": "https://astoriahotspringspark.org/hot-springs/"
+   "source": "https://astoriahotspringspark.org/hot-springs/",
+   "local": "assets/reference-ae09af0e347dcfaf.jpg"
   },
   {
    "title": {
@@ -631,7 +680,8 @@ const dayPhotos = [
     "zh": "蛇河 · 野温泉参考"
    },
    "url": "https://images.squarespace-cdn.com/content/v1/5fa073017debe0328dda8f9c/1629587995463-3BDQNYG7CFFTF1F0UJ7N/Astoria%2BHot%2BSprings%2B%281%29.jpg",
-   "source": "https://www.wanderinraw.com/post/astoria-mineral-hot-springs"
+   "source": "https://www.wanderinraw.com/post/astoria-mineral-hot-springs",
+   "local": "assets/reference-b544a29cf27f3196.jpg"
   },
   {
    "title": {
@@ -640,7 +690,8 @@ const dayPhotos = [
    },
    "url": "https://cdn.westyellowstonenet.com/images/content/1268_3072_West_Yellowstone_Zoo_lg.jpg",
    "source": "https://www.grizzlydiscoveryctr.org/animals/wolves",
-   "backup": "https://camperchronicles.com/wp-content/uploads/2022/06/aimg_1088.jpg"
+   "backup": "https://camperchronicles.com/wp-content/uploads/2022/06/aimg_1088.jpg",
+   "local": "assets/reference-c50fee17e728ed4f.jpg"
   },
   {
    "title": {
@@ -649,7 +700,8 @@ const dayPhotos = [
    },
    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/528930837.jpg?k=04754795b5a247a56b327ff41537fbb53abf44c0eb7e6e0dc7797f484c2dd873&o=",
    "source": "https://www.jacksonholewy.com/directory/hampton-inn-jackson-hole1/",
-   "backup": "https://jhcr.imgix.net/images/exterior_winter_shot_2.jpg?auto=compress%2Cformat&fit=max&h=1080&q=80&s=c53cdc2b299ce3be0f7b69b04c9f4e42&w=1920"
+   "backup": "https://jhcr.imgix.net/images/exterior_winter_shot_2.jpg?auto=compress%2Cformat&fit=max&h=1080&q=80&s=c53cdc2b299ce3be0f7b69b04c9f4e42&w=1920",
+   "local": "assets/reference-c2e7326d612ba2af.jpg"
   },
   {
    "title": {
@@ -657,7 +709,8 @@ const dayPhotos = [
     "zh": "The Bistro · 前菜参考"
    },
    "url": "https://cdn.sanity.io/images/2t27tguw/production/8a4efd200ae62fc6cd1a65193989eb6d550d778a-3000x2000.jpg?auto=format&rect=296%2C0%2C2704%2C2000&w=1280",
-   "source": "https://thecloudveil.com/dining"
+   "source": "https://thecloudveil.com/dining",
+   "local": "assets/reference-884bc8e298a859c2.jpg"
   }
  ],
  [
@@ -667,7 +720,8 @@ const dayPhotos = [
     "zh": "Fontainebleau · 酒店外观"
    },
    "url": "https://www.fontainebleaulasvegas.com/uploads/2024/02/1-1-2.jpg",
-   "source": "https://www.fontainebleaulasvegas.com/"
+   "source": "https://www.fontainebleaulasvegas.com/",
+   "local": "assets/reference-1b9a59fca3fe0743.jpg"
   },
   {
    "title": {
@@ -676,7 +730,8 @@ const dayPhotos = [
    },
    "url": "https://architizer-prod.imgix.net/media/1498061880255CLB_Gensler-Jackson_Hole_Airport2-6256.jpg?auto=format%2Ccompress&cs=strip&q=60&w=1680",
    "source": "https://www.jacksonhole.com/environment",
-   "backup": "https://www.datocms-assets.com/50871/1632326196-winter-air-air-09.jpg?fit=crop&h=480&w=640"
+   "backup": "https://www.datocms-assets.com/50871/1632326196-winter-air-air-09.jpg?fit=crop&h=480&w=640",
+   "local": "assets/reference-b3af7e24469f0d91.jpg"
   },
   {
    "title": {
@@ -695,7 +750,8 @@ const dayPhotos = [
     "zh": "Vida · 牛油果吐司"
    },
    "url": "https://www.fontainebleaulasvegas.com/uploads/2025/06/fountj93556-1_455x455.jpg",
-   "source": "https://www.fontainebleaulasvegas.com/dining/restaurants/vida/"
+   "source": "https://www.fontainebleaulasvegas.com/dining/restaurants/vida/",
+   "local": "assets/reference-ba141e2a1fc56470.jpg"
   },
   {
    "title": {
@@ -703,7 +759,8 @@ const dayPhotos = [
     "zh": "Wynn · 中庭参考"
    },
    "url": "https://images.squarespace-cdn.com/content/v1/58e40f431e5b6c3e98059cf5/1660754489936-S88TX4E0U6EO4GFGJ9T6/Wynn%2BAtrium.jpg",
-   "source": "https://www.wynnlasvegas.com/hotel-information/retail"
+   "source": "https://www.wynnlasvegas.com/hotel-information/retail",
+   "local": "assets/reference-c31c1b7bb063da6c.jpg"
   },
   {
    "title": {
@@ -711,7 +768,8 @@ const dayPhotos = [
     "zh": "Fontainebleau · 泳池区参考"
    },
    "url": "https://www.fontainebleaulasvegas.com/uploads/2024/08/FBLV_Pool_14-e1722972369680.jpg",
-   "source": "https://www.fontainebleaulasvegas.com/experiences/"
+   "source": "https://www.fontainebleaulasvegas.com/experiences/",
+   "local": "assets/reference-2bc4ad25cdc6699c.jpg"
   },
   {
    "title": {
@@ -719,7 +777,8 @@ const dayPhotos = [
     "zh": "Washing Potato · 点心"
    },
    "url": "https://www.fontainebleaulasvegas.com/uploads/2025/06/fountaink95589_745x588_image-5.jpg",
-   "source": "https://www.fontainebleaulasvegas.com/dining/restaurants/washing-potato/"
+   "source": "https://www.fontainebleaulasvegas.com/dining/restaurants/washing-potato/",
+   "local": "assets/reference-8cfbc43e782b1637.jpg"
   },
   {
    "title": {
@@ -736,7 +795,8 @@ const dayPhotos = [
    },
    "url": "https://imgcache.dealmoon.com/fsvrugccache.dealmoon.com/ugc/8f2/c6b/130/b1d28582addc080b60a3196.jpg_1280_1280_3_4e0e.jpg",
    "source": "https://chubbycattle.com/locations/las-vegas/",
-   "backup": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/b6/82/0b/caption.jpg?h=-1&s=1&w=1200"
+   "backup": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/b6/82/0b/caption.jpg?h=-1&s=1&w=1200",
+   "local": "assets/reference-6d4119356ea325ac.jpg"
   },
   {
    "title": {
@@ -745,7 +805,8 @@ const dayPhotos = [
    },
    "url": "https://s6.localdatacdn.com/images/9013409/d_mikiya_wagyu_shabu_house_photo.jpg?q=69b65b304d23a",
    "source": "https://mikiyashabu.com/project/las-vegas-nv/",
-   "backup": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/82/42/70/caption.jpg?h=1200&s=1&w=1200"
+   "backup": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/82/42/70/caption.jpg?h=1200&s=1&w=1200",
+   "local": "assets/reference-b1b5293d91fe5ce4.jpg"
   },
   {
    "title": {
@@ -761,7 +822,8 @@ const dayPhotos = [
     "zh": "Jollibee · 招牌炸鸡"
    },
    "url": "https://cdn.shopify.com/s/files/1/0580/3245/5858/products/jolly-spaghetti-with-2pc-chickenjoy.jpg?v=1635459547",
-   "source": "https://www.jollibeefoods.com/"
+   "source": "https://www.jollibeefoods.com/",
+   "local": "assets/reference-1f8a9f7fa8838dd7.jpg"
   }
  ],
  [
@@ -771,7 +833,8 @@ const dayPhotos = [
     "zh": "Chez Bon Bon · 糕点柜台"
    },
    "url": "https://pub-ba1a74be17d7442a9f2541946eb9510e.r2.dev/shops/4c98e250-82f1-42b0-810e-ec80e4f1d5da/3.jpg",
-   "source": "https://joe.coffee/locations/nv/las-vegas/chez-bon-bon-las-vegas/"
+   "source": "https://joe.coffee/locations/nv/las-vegas/chez-bon-bon-las-vegas/",
+   "local": "assets/reference-705e1f392b570c2a.jpg"
   },
   {
    "title": {
